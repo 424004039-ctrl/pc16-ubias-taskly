@@ -27,16 +27,40 @@ Students often struggle to keep track of assignments, deadlines, schedules, and 
 
 ## Screens
 
-Screenshots of the application will be added here.
+## Screenshots
 
-| Screen | Screenshot |
-|---|---|
-| Home Dashboard | To be added |
-| Tasks | To be added |
-| Calendar | To be added |
-| Notes | To be added |
-| Student Profile | To be added |
-| Progress Tracking | To be added |
+### Home Dashboard
+![Home](lib/sceenshots/home.png)
+
+### Tasks
+![Tasks](lib/sceenshots/Tasks.png)
+
+### Add Task
+![Add Task](lib/sceenshots/add%20task.png)
+
+### Add Task 1
+![Add Task 1](lib/sceenshots/add%20task1.png)
+
+### Task Details
+![Task Details](lib/sceenshots/task%20details.png)
+
+### Calendar
+![Calendar](lib/sceenshots/calendar.png)
+
+### Choose Date
+![Choose Date](lib/sceenshots/choose%20date.png)
+
+### Notes
+![Notes](lib/sceenshots/notes.png)
+
+### Add Notes
+![Add Notes](lib/sceenshots/add%20notes.png)
+
+### Student Profile
+![Profile](lib/sceenshots/profile.png)
+
+### Progress Tracking
+![Progress](lib/sceenshots/progress.png)
 
 ## Installation and Setup
 
